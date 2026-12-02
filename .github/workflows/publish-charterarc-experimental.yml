@@ -175,7 +175,7 @@ jobs:
           ' "$dist_tags_json" "$versions_json" "$version"
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-          NPM_TRUSTED_OWNERS: "heggria,muyun"
+          NPM_TRUSTED_OWNERS: "heggria"
           PUBLISH_REPOSITORY_URL: "https://github.com/heggria/taskflow"
           PUBLISH_WORKFLOW_PATH: ".github/workflows/publish-charterarc-experimental.yml"
           PUBLISH_REF: ${{ env.PUBLISH_REF }}

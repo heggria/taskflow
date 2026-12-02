@@ -108,7 +108,7 @@ async function main() {
 	const metadata = JSON.parse(execFileSync("npm", ["view", spec, "--json"], { encoding: "utf8" }));
 	const localIntegrity = packIntegrity(packageDir, tarball);
 	const provenanceStatement = await fetchProvenanceStatement(metadata?.dist?.attestations?.url);
-	const trustedOwners = (process.env.NPM_TRUSTED_OWNERS ?? "heggria,muyun")
+	const trustedOwners = (process.env.NPM_TRUSTED_OWNERS ?? "heggria")
 		.split(",")
 		.map((v) => v.trim())
 		.filter(Boolean);
