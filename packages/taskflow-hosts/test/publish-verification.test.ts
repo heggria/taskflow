@@ -170,9 +170,9 @@ test("every repository workflow pins third-party actions to verified full SHAs",
 		["actions/setup-node", "949feb2413d6458794dcd2491c4babbbce0c15c1"],
 		["actions/upload-pages-artifact", "fc324d3547104276b827a68afc52ff2a11cc49c9"],
 		["actions/deploy-pages", "368f82528645a54fb793d4d04e342629a3f51346"],
-		["github/codeql-action/init", "33d7b85da1a04171e211befe2c739303b9a4c066"], // v4.39.3
-		["github/codeql-action/analyze", "33d7b85da1a04171e211befe2c739303b9a4c066"],
-		["hashgraph-online/ai-plugin-scanner-action", "9b169fc65d09b24726b66d70b3563ab563158b58"],
+		["github/codeql-action/init", "915412ff23e8b7659517e607487dbeae018f2934"], // v4.39.5
+		["github/codeql-action/analyze", "915412ff23e8b7659517e607487dbeae018f2934"],
+		["hashgraph-online/ai-plugin-scanner-action", "6ed3f34b07bbd674da934c532cc7473ab6365d29"], // v1.2.821
 	]);
 	const files = readdirSync(workflowDir).filter((file) => /\.ya?ml$/.test(file));
 	assert.ok(files.length > 0, "no workflow files found");
