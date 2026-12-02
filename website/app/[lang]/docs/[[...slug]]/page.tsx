@@ -130,9 +130,10 @@ export default async function Page({
 		url: canonicalUrl,
 		inLanguage: language,
 		author: {
-			"@type": "Organization",
-			name: "heggria",
-			url: "https://github.com/heggria",
+			"@type": "Person",
+			"@id": "https://heggria.github.io/#person",
+			name: "Heggria",
+			url: "https://heggria.github.io/",
 		},
 	};
 

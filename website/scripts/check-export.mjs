@@ -33,6 +33,37 @@ for (const relative of fs.globSync("**/*.html", { cwd: distPath })) {
 			target.startsWith("/taskflow/");
 		if (!safe) throw new Error(`${relative}: refresh target escapes the /taskflow basePath: ${target}`);
 	}
+	if (html.includes('type="application/ld+json"') && html.includes('"@type":"Organization"')) {
+		throw new Error(`${relative}: JSON-LD author must be Person (@id https://heggria.github.io/#person), not Organization`);
+	}
 }
 
-process.stdout.write("Static export redirect/basePath check passed.\n");
+const llmsPath = new URL("llms.txt", dist);
+if (!fs.existsSync(llmsPath)) {
+	throw new Error("Static export is missing llms.txt");
+}
+const llmsContent = fs.readFileSync(llmsPath, "utf8");
+if (!llmsContent.includes("https://heggria.github.io/llms.txt")) {
+	throw new Error("llms.txt must link back to https://heggria.github.io/llms.txt");
+}
+
+for (const page of [
+	"en/index.html",
+	"zh-cn/index.html",
+	"en/docs/index.html",
+	"zh-cn/docs/index.html",
+	"en/docs/what-is-taskflow/index.html",
+	"zh-cn/docs/what-is-taskflow/index.html",
+]) {
+	const html = fs.readFileSync(new URL(page, dist), "utf8");
+	if (!html.includes('"@id":"https://heggria.github.io/#person"')) {
+		throw new Error(`${page}: missing Person @id https://heggria.github.io/#person in JSON-LD`);
+	}
+	for (const lang of ["en", "zh-CN", "x-default"]) {
+		if (!new RegExp(`hreflang="${lang}"`, "i").test(html)) {
+			throw new Error(`${page}: missing bidirectional hreflang="${lang}"`);
+		}
+	}
+}
+
+process.stdout.write("Static export redirect/basePath/SEO check passed.\n");
