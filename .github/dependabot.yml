@@ -9,6 +9,9 @@ updates:
     groups:
       dev-dependencies:
         dependency-type: "development"
+      fumadocs:
+        patterns:
+          - "fumadocs-*"
       typebox:
         patterns:
           - "typebox"
@@ -19,3 +22,7 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
