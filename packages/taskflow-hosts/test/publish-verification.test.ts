@@ -12,7 +12,7 @@ function fixtures() {
 	return {
 		pkg,
 		localIntegrity,
-		trustedOwners: ["heggria", "muyun"],
+		trustedOwners: ["heggria"],
 		expectedRepository: "https://github.com/heggria/taskflow",
 		expectedRef: "refs/tags/v0.2.1",
 		expectedSha: "deadbeef",

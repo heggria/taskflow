@@ -251,7 +251,7 @@ jobs:
           node scripts/verify-release-dist-tags.mjs "$VERSION" "$NPM_TAG"
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-          NPM_TRUSTED_OWNERS: "heggria,muyun"
+          NPM_TRUSTED_OWNERS: "heggria"
           PUBLISH_REPOSITORY_URL: "https://github.com/heggria/taskflow"
 
   release:
