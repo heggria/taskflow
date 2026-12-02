@@ -1,0 +1,42 @@
+# taskflow
+
+> Declarative runtime for coding-agent workflows by Heggria. Turns a task graph into a verifiable execution contract, runs phases in isolated subagent contexts, and routes admitted filesystem effects through one resource transaction authority.
+
+- Author: [Heggria](https://heggria.github.io/)
+- Author site index: [https://heggria.github.io/llms.txt](https://heggria.github.io/llms.txt)
+- Source repository: [https://github.com/heggria/taskflow](https://github.com/heggria/taskflow)
+- Version: 1.0.0 (MIT License, Node.js >= 22.19.0)
+- Languages: English (`/taskflow/en/`) and Simplified Chinese (`/taskflow/zh-cn/`), 1:1 mirrored documentation routes.
+
+## Core Documentation
+
+- [Home (English)](https://heggria.github.io/taskflow/en/): Product overview, declared-effect contract, and installation rail.
+- [Home (Chinese)](https://heggria.github.io/taskflow/zh-cn/): Simplified Chinese overview and installation rail.
+- [Documentation Index](https://heggria.github.io/taskflow/en/docs/): Full navigation across Trusted Effects, quickstart, concepts, syntax, compiler/runtime, host guides, and reference.
+- [Trusted Effects](https://heggria.github.io/taskflow/en/docs/trusted-effects/): Declared `effects[]`, typed `PathRef`, confidentiality/integrity labels, resource transactions, `why-effect` ledger explanations, and explicit non-claims.
+- [Getting Started](https://heggria.github.io/taskflow/en/docs/getting-started/): Host installation and first verifiable coding-agent DAG run.
+- [What is taskflow](https://heggria.github.io/taskflow/en/docs/what-is-taskflow/): Problem statement, architecture overview, and workflow contract model.
+- [Compiler and Runtime](https://heggria.github.io/taskflow/en/docs/compiler-runtime/): TypeScript DSL (`.tf.ts`), FlowIR, deterministic replay, background runs, and incremental recompute.
+- [Core Concepts](https://heggria.github.io/taskflow/en/docs/concepts/): DAGs, phase types, interpolation, verification gates, context and workspace isolation, shared context tree, and resume.
+- [Syntax Reference](https://heggria.github.io/taskflow/en/docs/syntax/): Flow definitions, phase types, control flow, budgets, caching, and scorers.
+- [Commands and MCP Tools Reference](https://heggria.github.io/taskflow/en/docs/reference/): CLI commands, shorthand syntax, and the 20-tool MCP surface including `taskflow_why_effect`.
+
+## Host Adapter Guides
+
+- [Host Guides Overview](https://heggria.github.io/taskflow/en/docs/guides/): Adapter setup across all six supported coding-agent hosts plus templates and case studies.
+- [Pi](https://heggria.github.io/taskflow/en/docs/guides/pi/): Native extension (`pi-taskflow`), `/tf` commands, run views, and interactive approvals.
+- [Codex](https://heggria.github.io/taskflow/en/docs/guides/codex/): Plugin and stdio MCP delivery (`codex-taskflow`).
+- [Claude Code](https://heggria.github.io/taskflow/en/docs/guides/claude-code/): Plugin and stdio MCP delivery (`claude-taskflow`).
+- [OpenCode](https://heggria.github.io/taskflow/en/docs/guides/opencode/): MCP configuration and generated skill (`opencode-taskflow`).
+- [Grok Build](https://heggria.github.io/taskflow/en/docs/guides/grok-build/): MCP delivery with explicit host profiles (`grok-taskflow`).
+- [Hermes Agent](https://heggria.github.io/taskflow/en/docs/guides/hermes/): MCP delivery with explicit child toolsets and isolation policy (`hermes-taskflow`).
+
+## Comparisons and Articles
+
+- [Comparisons](https://heggria.github.io/taskflow/en/docs/comparisons/): Architectural comparisons against LangGraph, ad-hoc subagents, and workflow engines.
+- [Blog](https://heggria.github.io/taskflow/en/docs/blog/): Engineering notes on task graphs, MCP orchestration, and plan-before-spend verification.
+
+## Published npm Packages (1.0.0)
+
+- Core and compiler: `taskflow-core`, `taskflow-dsl`, `taskflow-hosts`, `taskflow-mcp-core`
+- Host adapters: `pi-taskflow`, `claude-taskflow`, `codex-taskflow`, `opencode-taskflow`, `grok-taskflow`, `hermes-taskflow`

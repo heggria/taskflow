@@ -348,9 +348,10 @@ export default async function HomePage({
 		url: `${SITE}/${lang}/`,
 		offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
 		author: {
-			"@type": "Organization",
-			name: "heggria",
-			url: "https://github.com/heggria",
+			"@type": "Person",
+			"@id": "https://heggria.github.io/#person",
+			name: "Heggria",
+			url: "https://heggria.github.io/",
 		},
 	};
 

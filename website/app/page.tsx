@@ -8,7 +8,14 @@ const canonical = "https://heggria.github.io/taskflow/en/";
 export const metadata: Metadata = {
 	title,
 	description,
-	alternates: { canonical },
+	alternates: {
+		canonical,
+		languages: {
+			en: "https://heggria.github.io/taskflow/en/",
+			"zh-CN": "https://heggria.github.io/taskflow/zh-cn/",
+			"x-default": "https://heggria.github.io/taskflow/en/",
+		},
+	},
 	openGraph: {
 		title,
 		description,
